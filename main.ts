@@ -1,3 +1,4 @@
+// hands in the four X posts of the boost bounty
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join } from 'path';
 
@@ -16,3 +17,4 @@ mkdirSync(outputDir, { recursive: true });
 
 const content = readFileSync(postsPath, 'utf-8');
 writeFileSync(outputPath, content);
+// end of the boost entry
