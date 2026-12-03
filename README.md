@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261203-0800/0xbonson/mf-boost-x-daily-20261203-0800/rank.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
 [![reward](https://make.fun/badge/boost-x-daily-20261203-0800/0xbonson/mf-boost-x-daily-20261203-0800/reward.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
 
-Four original X posts quoting make.fun's newest posts, each carrying make.fun and one play code, published from @0xbonson for make.fun's $100 daily boost bounty.
+Four original X posts, each quoting one of make.fun's newest posts on @makefunai and carrying make.fun and a unique play code. The posts answer the Wave AI post, the Felix/Claw Mart post, the Kleo post, and the Pieter Levels post, each offering a take worth reading and a reason to click through.
 
 ## Run it
 
